@@ -24,6 +24,13 @@ KVM is disabled.
 
 **Bootloop?** Run `fastboot flash boot boot.img`.
 
+## Screenshots
+<img width="1080" height="2400" alt="Screenshot_20261213-151850_BakaSU" src="https://github.com/user-attachments/assets/42c241ff-32ac-49db-80ea-4e1eec6b0ef3" />
+
+
+<img width="1080" height="2400" alt="Screenshot_20261213-151856_Trebuchet" src="https://github.com/user-attachments/assets/40103d8b-48cc-4e86-b0ec-115148e9cab0" />
+
+
 ## Credits
 - Kernel / Workflow: [@liuweien339-sys](https://github.com/liuweien339-sys)
 - DroidSpaces: [@ravindu644](https://github.com/ravindu644)
